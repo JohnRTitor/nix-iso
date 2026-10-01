@@ -13,11 +13,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1788208601,
-        "narHash": "sha256-oXYHCx+eOH7HvWwUBzKjcw7EbQlpx541i0jNXvyLlXs=",
+        "lastModified": 1790641555,
+        "narHash": "sha256-9rP+pBk/4HFwpiR6p0xhzZNLxtSYKlG/uyZCR9BRAcM=",
         "owner": "koverstreet",
         "repo": "bcachefs-tools",
-        "rev": "b8ce23bf5e4e6dd223085c7e6d6cb0392755c0c0",
+        "rev": "539525dc61377eac0682d6ee567e7f59fb66ca5c",
         "type": "github"
       },
       "original": {
@@ -98,11 +98,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1788236725,
-        "narHash": "sha256-IKTKxnGnfIqsrbiDEFMqPFerGQDuf6FaBA8XQqGkEwM=",
+        "lastModified": 1790830400,
+        "narHash": "sha256-sFBXwlP5uPWOsiItAOx87pb24lGUOCS06zSLIyyVGVw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c4d53e0cbbcf404101e174c9a71c9857484f5914",
+        "rev": "6f1f32a0aa1680ce0d8eadeb1cc1377e6666cb6d",
         "type": "github"
       },
       "original": {
